@@ -1,0 +1,1 @@
+var e=new Intl.Segmenter(`zh`,{granularity:`grapheme`}),t=t=>Array.from(e.segment(t)).length;function n(t,n=15){let r=0;for(let{index:i}of e.segment(t))if(++r>n)return t.slice(0,i);return t}export{n,t};

@@ -1,0 +1,42 @@
+[
+  {
+    "package": "@fontsource/noto-sans-sc",
+    "version": "5.3.2",
+    "url": "https://registry.npmjs.org/@fontsource/noto-sans-sc/-/noto-sans-sc-5.3.2.tgz",
+    "file": "noto-sans-sc-chinese-simplified-700-normal.woff2",
+    "license": "OFL-1.1",
+    "sha256": "e1df51edc00bce27b58044e829fb8ec6accc8a5daece475413de90d52818845c"
+  },
+  {
+    "package": "@fontsource/noto-serif-sc",
+    "version": "5.3.2",
+    "url": "https://registry.npmjs.org/@fontsource/noto-serif-sc/-/noto-serif-sc-5.3.2.tgz",
+    "file": "noto-serif-sc-chinese-simplified-700-normal.woff2",
+    "license": "OFL-1.1",
+    "sha256": "6fee904c45179102c1176bab222caeea1b5618c8aa2701644d0aacd34ccab533"
+  },
+  {
+    "package": "@fontsource/zcool-kuaile",
+    "version": "5.3.1",
+    "url": "https://registry.npmjs.org/@fontsource/zcool-kuaile/-/zcool-kuaile-5.3.1.tgz",
+    "file": "zcool-kuaile-chinese-simplified-400-normal.woff2",
+    "license": "OFL-1.1",
+    "sha256": "843e756c6f01753694d4f5a4e1a91ab295848131e0ce971580dd876d035713fd"
+  },
+  {
+    "package": "@fontsource/zcool-qingke-huangyou",
+    "version": "5.3.1",
+    "url": "https://registry.npmjs.org/@fontsource/zcool-qingke-huangyou/-/zcool-qingke-huangyou-5.3.1.tgz",
+    "file": "zcool-qingke-huangyou-chinese-simplified-400-normal.woff2",
+    "license": "OFL-1.1",
+    "sha256": "6fc130d9d508e61fe6fd95f70a8b9251349b0e97810c1d537e3322b45739e3e0"
+  },
+  {
+    "package": "@fontsource/ma-shan-zheng",
+    "version": "5.3.2",
+    "url": "https://registry.npmjs.org/@fontsource/ma-shan-zheng/-/ma-shan-zheng-5.3.2.tgz",
+    "file": "ma-shan-zheng-chinese-simplified-400-normal.woff2",
+    "license": "OFL-1.1",
+    "sha256": "5b31c15b66b61a62ce0ee2d12da1c667ef589272cbfdad1e5bbc930ddf01dabb"
+  }
+]
